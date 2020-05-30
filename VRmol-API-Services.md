@@ -1,7 +1,7 @@
 
-## VRmol Service API
+## VRmol API Services
 
-You can access VRmol Service (including drug auto-docking, genomic variations, speech recognition, sequence conservation visualization) by URL. Option settings are listed below. Once you request the service, VRmol will response and return with a json format string, which consists of data or warning information.
+You can access VRmol API Services (including drug drug docking, genomic variations, speech recognition, sequence conservation visualization) by URL. Option settings are listed below. Once you request the service, VRmol will response and return with a json format string, which consists of data or warning information.
 
 
 ###  Genomic Variations

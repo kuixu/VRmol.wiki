@@ -31,7 +31,7 @@
   * [Sharing by URL](https://github.com/kuixu/VRmol/wiki/Sharing-by-URL)
     * [URL Options](https://github.com/kuixu/VRmol/wiki/)
     * [Examples for API ](https://github.com/kuixu/VRmol/wiki/)
-  * [VRmol Service API](https://github.com/kuixu/VRmol/wiki/Sharing-by-URL)
+  * [VRmol API Services](https://github.com/kuixu/VRmol/wiki/Sharing-by-URL)
     * [Genomic Variations](https://github.com/kuixu/VRmol/wiki/)
     * [Sequence Conservation](https://github.com/kuixu/VRmol/wiki/)
     * [Drug data API](https://github.com/kuixu/VRmol/wiki/)
