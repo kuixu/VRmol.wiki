@@ -231,7 +231,7 @@ https://vrmol.net/server/api.php?taskid=13&pdbid=1MI6
 
 
 
-### AutoDock
+### Drug Docking
 
 | Options    | Data Type |Value  |Comment|
 | :------ | :------ |:------ |:------ |

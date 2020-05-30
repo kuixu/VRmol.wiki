@@ -1,6 +1,8 @@
 
 
-## Desktop Mode 
+## NonVR Mode 
+
+[TOC]
 
 ### Getting Started 
 #### Mouse Usage
