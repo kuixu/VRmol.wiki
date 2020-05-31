@@ -43,7 +43,7 @@ For experiencing VR Scene in VRmol, a VR device is required. VR devices such as 
     </tr>
 </tbody>
 </table>
- \*: Recommanded.
+ *: Recommanded.
 
 
 
