@@ -2,7 +2,6 @@
 
 ## NonVR Mode 
 
-[TOC]
 
 ### Getting Started 
 #### Mouse Usage
