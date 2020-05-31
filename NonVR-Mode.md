@@ -275,7 +275,7 @@ Here is an example videos for structure editing in VRmol.
 
 
 
-### Genome Variations (V)
+### Genomic Variations (V)
 
 "Mutation" option provides a handy way to view genomic variation sites in the target structure by connecting to TCGA, CCLE, ExAc and dbSNP databases. By clicking "Mutation", **TCGA**, **CCLE**, **ExAC** and **dbSNP** will apear. And you can view genomic mutation sites (highlighted by twinkling balls) on the loaded structure by selecting these databases.
 

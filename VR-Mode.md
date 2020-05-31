@@ -1,8 +1,4 @@
-
-
 ## VR Mode 
-
-[TOC]
 
 ### Getting Started 
 #### VR Device
@@ -17,36 +13,35 @@ For experiencing VR Scene in VRmol, a VR device is required. VR devices such as 
 <th><strong>Web Browser</strong></th>
 </tr>
 </thead>
-   <tbody>
-      <tr>
-         <td>Windows Mixed Reality*</td>
-         <td>Windows 10    (build 1903+)</td>
-         <td>
-            <a href="https://www.microsoft.com/en-us/edge">Microsoft Edge(v81+)</a>
-            <a>Google Chrome(v81+)</a>
-            <a>Firefox Reality</a>
-         </td>
-      </tr>
-      <tr>
-         <td>HTC VIVE</td>
-         <td>Windows 10    (build 1903+)</td>
-         <td>
-            <a href="https://www.microsoft.com/en-us/edge">Microsoft Edge(v81+)</a>
-            <a>Google Chrome(v81+)</a>
-            <a>Firefox Reality</a>
-         </td>
-      </tr>
-      <tr>
-         <td>Oculus Rift</td>
-         <td>Windows 10    (build 1903+)</td>
-         <td>
-            <a href="https://www.microsoft.com/en-us/edge">Microsoft Edge(v81+)</a>
-            <a>Google Chrome(v81+)</a>
-            <a>Firefox Reality</a>
-         </td>
-      </tr>
-      
-    </tbody>
+<tbody>
+    <tr>
+        <td>Windows Mixed Reality*</td>
+        <td>Windows 10    (build 1903+)</td>
+        <td>
+        <a href="https://www.microsoft.com/en-us/edge">Microsoft Edge(v81+)</a>
+        <a>Google Chrome(v81+)</a>
+        <a>Firefox Reality</a>
+        </td>
+    </tr>
+    <tr>
+        <td>HTC VIVE</td>
+        <td>Windows 10    (build 1903+)</td>
+        <td>
+        <a href="https://www.microsoft.com/en-us/edge">Microsoft Edge(v81+)</a>
+        <a>Google Chrome(v81+)</a>
+        <a>Firefox Reality</a>
+        </td>
+    </tr>
+    <tr>
+        <td>Oculus Rift</td>
+        <td>Windows 10    (build 1903+)</td>
+        <td>
+        <a href="https://www.microsoft.com/en-us/edge">Microsoft Edge(v81+)</a>
+        <a>Google Chrome(v81+)</a>
+        <a>Firefox Reality</a>
+        </td>
+    </tr>
+</tbody>
 </table>
  \*: Recommanded.
 
