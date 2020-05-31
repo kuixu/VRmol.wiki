@@ -69,7 +69,7 @@ Notably, the mouse in the desktop interface can also control structural operatio
 
 #### Entering VR Scene (V)
 
-Access VRmol at https://VRmol.net through a [WebVR](https://webvr.rocks/) enabled web browser, such as Microsoft Edge and Firefox Nightly. Once you finish typing the website and press Enter button, an VRmol user interface will appear as follows:![image-20190216151729944](figs/de/vrmode.png)
+Access VRmol at https://VRmol.net through a [WebVR](https://immersiveweb.dev/) enabled web browser, such as Microsoft Edge and Firefox Nightly. Once you finish typing the website and press Enter button, an VRmol user interface will appear as follows:![image-20190216151729944](figs/de/vrmode.png)
 
 Click `VR Mode` button at the bottom of the VRmol user interface using the left mouse button, and the VR starting interface will appear as follows. Click the `ENTER VR` button by using the left mouse button to enter VR Scene.![image-20190216153456628](figs/de/entervr.png)
 
@@ -165,19 +165,19 @@ Menu → Main Structure → Ribbon-SS
 The gallery of these styles is shown below.
 | Line    | Backbone  |  Sphere  |
 | :------: | :------: | :------: |
-| ![Representation_1](figs\vr\Representation_1.png)| ![Representation_2](figs\vr\Representation_2.png) | ![Representation_3](figs\vr\Representation_3.png) |
+| ![Representation_1](figs/vr/Representation_1.png)| ![Representation_2](figs/vr/Representation_2.png) | ![Representation_3](figs/vr/Representation_3.png) |
 
 | Stick  | Ball & Rod  |   Tube  |
 | :------: | :------: | :------: |
-| ![Representation_4](figs\vr\Representation_4.png)| ![Representation_5](figs\vr\Representation_5.png) | ![Representation_6](figs\vr\Representation_6.png)|
+| ![Representation_4](figs/vr/Representation_4.png)| ![Representation_5](figs/vr/Representation_5.png) | ![Representation_6](figs/vr/Representation_6.png)|
 
 | Ribbon-flat | Ribbon-ellipse   |   Ribbon-rectangle  |
 | :------: | :------: | :------: |
-| ![Representation_7](figs\vr\Representation_7.png)| ![Representation_12](figs\vr\Representation_12.png) | ![Representation_8](figs\vr\Representation_8.png)|
+| ![Representation_7](figs/vr/Representation_7.png)| ![Representation_12](figs/vr/Representation_12.png) | ![Representation_8](figs/vr/Representation_8.png)|
 
 | Ribbon-strip | Ribbon-railway   |   Ribbon-Secondary Structure  |
 | :------: | :------: | :------: |
-| ![Representation_9](figs\vr\Representation_9.png) |  ![Representation_10](figs\vr\Representation_10.png) |  ![Representation_11](figs\vr\Representation_11.png) |
+| ![Representation_9](figs/vr/Representation_9.png) |  ![Representation_10](figs/vr/Representation_10.png) |  ![Representation_11](figs/vr/Representation_11.png) |
 
 
 
@@ -210,7 +210,7 @@ The gallery of these styles is shown below.
 
 | Line | Sphere  |   Stick | Ball & Rod |
 | :------: | :------: | :------: | :------: |
-| ![ligand_line](figs\vr\ligand_line.png) |  ![ligand_sphere](figs\vr\ligand_sphere.png) |  ![ligand_stick](figs\vr\ligand_stick.png) |![ligand_ball&rod](figs\vr\ligand_ball&rod.png) |
+| ![ligand_line](figs/vr/ligand_line.png) |  ![ligand_sphere](figs/vr/ligand_sphere.png) |  ![ligand_stick](figs/vr/ligand_stick.png) |![ligand_ball&rod](figs/vr/ligand_ball&rod.png) |
 
 
 
@@ -301,15 +301,15 @@ The gallery of these styles is shown below.
 
 | Color by Element    | Color by Residue   | Color by Secondary Structure |
 | :------: | :------: | :------: |
-| ![color_1](figs\vr\color_ele2.png) | ![color_1](figs\vr\color_8.png) | ![color_3](figs\vr\color_9.png) |
+| ![color_1](figs/vr/color_ele2.png) | ![color_1](figs/vr/color_8.png) | ![color_3](figs/vr/color_9.png) |
 
 | Color by Representation    | Color by B-Factor   |   Color by Spectrum   |
 | :------: | :------: | :------: |
-| ![color_1](figs\vr\color_7.png) | ![color_1](figs\vr\color_1.png) | ![color_1](figs\vr\color_10.png)|
+| ![color_1](figs/vr/color_7.png) | ![color_1](figs/vr/color_1.png) | ![color_1](figs/vr/color_10.png)|
 
 | Color by Chain Spectrum    | Color by Hydrophobicity    |   Color by Conservation   |
 | :------: | :------: | :------: |
-| ![color_1](figs\vr\color_2.png) | ![color_1](figs\vr\color_5.png) | ![color_1](figs\vr\color_6.png) |
+| ![color_1](figs/vr/color_2.png) | ![color_1](figs/vr/color_5.png) | ![color_1](figs/vr/color_6.png) |
 
 
 
